@@ -1,0 +1,217 @@
+Welcome to the Shape Tree!
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Enter the file's name
+Printing after Reading In-Order
+Right Triangle Base: 2.0 Height: 2.0 Area: 2.0
+Right Triangle Base: 3.0 Height: 2.0 Area: 3.0
+Circle Radius: 2.0 Area: 12.566370614359172
+Rectangle Length: 2.0  Width: 7.0 Area: 14.0
+Right Triangle Base: 5.0 Height: 6.0 Area: 15.0
+Rectangle Length: 9.0  Width: 2.0 Area: 18.0
+Rectangle Length: 5.0  Width: 4.0 Area: 20.0
+Rectangle Length: 3.0  Width: 8.0 Area: 24.0
+Rectangle Length: 5.0  Width: 5.0 Area: 25.0
+Right Triangle Base: 9.0 Height: 9.0 Area: 40.5
+Circle Radius: 4.0 Area: 50.26548245743669
+Circle Radius: 7.0 Area: 153.93804002589985
+Circle Radius: 8.0 Area: 201.06192982974676
+Circle Radius: 9.0 Area: 254.46900494077323
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Which traversal?
+Enter 1. For Pre-order.
+Enter 2. For In-order
+Enter 3. For Post-order
+Rectangle Length: 5.0  Width: 4.0 Area: 20.0
+Right Triangle Base: 3.0 Height: 2.0 Area: 3.0
+Right Triangle Base: 2.0 Height: 2.0 Area: 2.0
+Rectangle Length: 2.0  Width: 7.0 Area: 14.0
+Circle Radius: 2.0 Area: 12.566370614359172
+Right Triangle Base: 5.0 Height: 6.0 Area: 15.0
+Rectangle Length: 9.0  Width: 2.0 Area: 18.0
+Circle Radius: 4.0 Area: 50.26548245743669
+Rectangle Length: 5.0  Width: 5.0 Area: 25.0
+Rectangle Length: 3.0  Width: 8.0 Area: 24.0
+Right Triangle Base: 9.0 Height: 9.0 Area: 40.5
+Circle Radius: 8.0 Area: 201.06192982974676
+Circle Radius: 7.0 Area: 153.93804002589985
+Circle Radius: 9.0 Area: 254.46900494077323
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Enter the type of shape to add
+Enter the base followed by the height
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Which traversal?
+Enter 1. For Pre-order.
+Enter 2. For In-order
+Enter 3. For Post-order
+Right Triangle Base: 2.0 Height: 2.0 Area: 2.0
+Right Triangle Base: 3.0 Height: 2.0 Area: 3.0
+Circle Radius: 2.0 Area: 12.566370614359172
+Rectangle Length: 2.0  Width: 7.0 Area: 14.0
+Right Triangle Base: 5.0 Height: 6.0 Area: 15.0
+Rectangle Length: 9.0  Width: 2.0 Area: 18.0
+Rectangle Length: 5.0  Width: 4.0 Area: 20.0
+Rectangle Length: 3.0  Width: 8.0 Area: 24.0
+Rectangle Length: 5.0  Width: 5.0 Area: 25.0
+Right Triangle Base: 9.0 Height: 9.0 Area: 40.5
+Circle Radius: 4.0 Area: 50.26548245743669
+Circle Radius: 7.0 Area: 153.93804002589985
+Circle Radius: 8.0 Area: 201.06192982974676
+Circle Radius: 9.0 Area: 254.46900494077323
+Right Triangle Base: 36.0 Height: 47.0 Area: 846.0
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Enter the type of shape to remove
+Enter the length followed by the width
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Which traversal?
+Enter 1. For Pre-order.
+Enter 2. For In-order
+Enter 3. For Post-order
+Right Triangle Base: 2.0 Height: 2.0 Area: 2.0
+Right Triangle Base: 3.0 Height: 2.0 Area: 3.0
+Circle Radius: 2.0 Area: 12.566370614359172
+Rectangle Length: 2.0  Width: 7.0 Area: 14.0
+Right Triangle Base: 5.0 Height: 6.0 Area: 15.0
+Rectangle Length: 9.0  Width: 2.0 Area: 18.0
+Rectangle Length: 3.0  Width: 8.0 Area: 24.0
+Rectangle Length: 5.0  Width: 5.0 Area: 25.0
+Right Triangle Base: 9.0 Height: 9.0 Area: 40.5
+Circle Radius: 4.0 Area: 50.26548245743669
+Circle Radius: 7.0 Area: 153.93804002589985
+Circle Radius: 8.0 Area: 201.06192982974676
+Circle Radius: 9.0 Area: 254.46900494077323
+Right Triangle Base: 36.0 Height: 47.0 Area: 846.0
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Enter the type of shape to Search
+Enter the radius
+Was the shape in the tree? true
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+The shape with the max area Right Triangle Base: 36.0 Height: 47.0 Area: 846.0
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Enter the maximum area
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Which traversal?
+Enter 1. For Pre-order.
+Enter 2. For In-order
+Enter 3. For Post-order
+Right Triangle Base: 2.0 Height: 2.0 Area: 2.0
+Right Triangle Base: 3.0 Height: 2.0 Area: 3.0
+Circle Radius: 2.0 Area: 12.566370614359172
+Rectangle Length: 2.0  Width: 7.0 Area: 14.0
+Right Triangle Base: 5.0 Height: 6.0 Area: 15.0
+Rectangle Length: 9.0  Width: 2.0 Area: 18.0
+Rectangle Length: 3.0  Width: 8.0 Area: 24.0
+Rectangle Length: 5.0  Width: 5.0 Area: 25.0
+Right Triangle Base: 9.0 Height: 9.0 Area: 40.5
+Circle Radius: 4.0 Area: 50.26548245743669
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+Enter the file's name
+
+Enter 1. To Read a Shape Tree from a File.
+Enter 2. To Print a Tree Traversal to the Console
+Enter 3. To Add a Shape.
+Enter 4. To Remove a Shape.
+Enter 5. To Search for a Shape.
+Enter 6. To Find the Shape with the Max Area.
+Enter 7. To Remove All Shapes Greater than an Area.
+Enter 8. To Print Shape Tree to File.
+Enter 0. To Quit.
+
+Goodbye!

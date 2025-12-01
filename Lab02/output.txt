@@ -1,0 +1,66 @@
+Welcome to the File I/O Problem's Solutions!
+Enter 1. For Test 1
+Enter 2. For Test 2
+Enter 9. To Quit
+
+-----------------------
+Test01
+-----------------------
+Testing method "pastTense" with the file "ItIs.txt" and outputting to "ItWas.txt"
+What
+was
+it?
+It
+was
+something
+after
+all,
+and
+something
+was
+not
+nothing.
+How
+was
+it
+described?
+was
+it
+big?
+was
+it
+small?
+was
+it
+green
+or
+was
+it
+purple
+or
+was
+it
+neither?
+was
+this
+it
+or
+was
+that
+it?
+Who
+knows?
+Enter 1. For Test 1
+Enter 2. For Test 2
+Enter 9. To Quit
+
+-----------------------
+Test02
+-----------------------
+Testing method "totalTubeVolume" with the file "./Tubes.txt"
+The total combined volume is: 20106.51499622167
+
+Enter 1. For Test 1
+Enter 2. For Test 2
+Enter 9. To Quit
+Goodbye!

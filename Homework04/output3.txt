@@ -1,0 +1,55 @@
+Welcome to the Robot Simulator
+Enter file for the Board
+Enter file for the Robot Commands
+OX___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Simulation begin
+Command 0
+_X___XXX__
+O__X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 1
+_X___XXX__
+_O_X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 2
+_X___XXX__
+__OX___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 3
+CRASH!
+Simulation end
+Quit? Enter "true" to quit or hit enter to run another simulation

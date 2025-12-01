@@ -1,0 +1,113 @@
+Grocery List Tester.
+
+-----------------------------------------------
+Test 1
+-----------------------------------------------
+Reading the grocery list.
+Grocery Item Name: Apples Value: 4.42
+Grocery Item Name: Bananas Value: 1.51
+Grocery Item Name: Strawberries Value: 2.51
+Grocery Item Name: Bell Peppers Value: 0.98
+Grocery Item Name: Carrots Value: 3.52
+Grocery Item Name: Broccoli Value: 2.04
+Grocery Item Name: Garlic Value: 6.12
+Grocery Item Name: Lemons/Limes Value: 0.32
+Grocery Item Name: Onion Value: 5.74
+Grocery Item Name: Parsley Value: 2.16
+Grocery Item Name: Cilantro Value: 3.11
+Grocery Item Name: Basil Value: 6.98
+Grocery Item Name: Potatoes Value: 5.32
+Grocery Item Name: Spinach Value: 4.11
+Grocery Item Name: Tomatoes Value: 7.38
+Grocery Item Name: Butter Value: 5.51
+Grocery Item Name: Sliced Cheese Value: 1.26
+Grocery Item Name: Shredded Cheese Value: 3.63
+Grocery Item Name: Milk Value: 4.67
+Grocery Item Name: Sour Cream Value: 0.74
+Grocery Item Name: Greek Yogurt Value: 7.21
+Grocery Item Name: Breadcrumbs Value: 4.93
+Grocery Item Name: Pasta Value: 1.49
+Grocery Item Name: Quinoa Value: 4.78
+Grocery Item Name: Rice Value: 6.96
+Grocery Item Name: Sandwich Bread Value: 1.22
+Grocery Item Name: Tortillas Value: 4.17
+
+-----------------------------------------------
+Test 2
+-----------------------------------------------
+Finding the total cost.
+Total Cost: 102.78999999999998
+
+-----------------------------------------------
+Test 3
+-----------------------------------------------
+Checking Contains with item known to be in the list
+Grocery Item Name: Potatoes Value: 5.32
+Contains? true
+Checking Contains with item known to NOT be in the list
+Grocery Item Name: none Value: 0.0
+Contains? false
+
+-----------------------------------------------
+Test 4
+-----------------------------------------------
+Accessing First Item in the list
+Grocery Item Name: Apples Value: 4.42
+
+Removing First Item in the list
+Grocery Item Name: Bananas Value: 1.51
+Grocery Item Name: Strawberries Value: 2.51
+Grocery Item Name: Bell Peppers Value: 0.98
+Grocery Item Name: Carrots Value: 3.52
+Grocery Item Name: Broccoli Value: 2.04
+Grocery Item Name: Garlic Value: 6.12
+Grocery Item Name: Lemons/Limes Value: 0.32
+Grocery Item Name: Onion Value: 5.74
+Grocery Item Name: Parsley Value: 2.16
+Grocery Item Name: Cilantro Value: 3.11
+Grocery Item Name: Basil Value: 6.98
+Grocery Item Name: Potatoes Value: 5.32
+Grocery Item Name: Spinach Value: 4.11
+Grocery Item Name: Tomatoes Value: 7.38
+Grocery Item Name: Butter Value: 5.51
+Grocery Item Name: Sliced Cheese Value: 1.26
+Grocery Item Name: Shredded Cheese Value: 3.63
+Grocery Item Name: Milk Value: 4.67
+Grocery Item Name: Sour Cream Value: 0.74
+Grocery Item Name: Greek Yogurt Value: 7.21
+Grocery Item Name: Breadcrumbs Value: 4.93
+Grocery Item Name: Pasta Value: 1.49
+Grocery Item Name: Quinoa Value: 4.78
+Grocery Item Name: Rice Value: 6.96
+Grocery Item Name: Sandwich Bread Value: 1.22
+Grocery Item Name: Tortillas Value: 4.17
+
+Accessing Fourth Item in the list
+Grocery Item Name: Carrots Value: 3.52
+
+Removing Fourth Item in the list
+Grocery Item Name: Bananas Value: 1.51
+Grocery Item Name: Strawberries Value: 2.51
+Grocery Item Name: Bell Peppers Value: 0.98
+Grocery Item Name: Broccoli Value: 2.04
+Grocery Item Name: Garlic Value: 6.12
+Grocery Item Name: Lemons/Limes Value: 0.32
+Grocery Item Name: Onion Value: 5.74
+Grocery Item Name: Parsley Value: 2.16
+Grocery Item Name: Cilantro Value: 3.11
+Grocery Item Name: Basil Value: 6.98
+Grocery Item Name: Potatoes Value: 5.32
+Grocery Item Name: Spinach Value: 4.11
+Grocery Item Name: Tomatoes Value: 7.38
+Grocery Item Name: Butter Value: 5.51
+Grocery Item Name: Sliced Cheese Value: 1.26
+Grocery Item Name: Shredded Cheese Value: 3.63
+Grocery Item Name: Milk Value: 4.67
+Grocery Item Name: Sour Cream Value: 0.74
+Grocery Item Name: Greek Yogurt Value: 7.21
+Grocery Item Name: Breadcrumbs Value: 4.93
+Grocery Item Name: Pasta Value: 1.49
+Grocery Item Name: Quinoa Value: 4.78
+Grocery Item Name: Rice Value: 6.96
+Grocery Item Name: Sandwich Bread Value: 1.22
+Grocery Item Name: Tortillas Value: 4.17

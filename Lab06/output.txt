@@ -1,0 +1,13 @@
+Enter any number of strings and I will sort by SORT’s.  Once you’re done entering sentences enter “quit”.
+
+sort SORTED!
+asdf
+Sort
+asdfsort
+sortzilla
+qwertqwertqwertqwertsortSORT
+asdfasdfsortSortSORTsort
+sortsortsortsortSORTSORTSORTSORT
+
+Would you like to sort more Strings?
+Goodbye!

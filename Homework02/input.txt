@@ -1,0 +1,15 @@
+1
+Collection.txt
+2
+Super
+Nintendo
+4
+SuperGames.txt
+false
+2
+Mega
+*
+4
+SuperGames.txt
+true
+0

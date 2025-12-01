@@ -1,0 +1,305 @@
+Welcome to the Robot Simulator
+Enter file for the Board
+Enter file for the Robot Commands
+OX___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Simulation begin
+Command 0
+_X___XXX__
+O__X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 1
+_X___XXX__
+_O_X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 2
+_X___XXX__
+__OX___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 3
+_XO__XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 4
+_X_O_XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 5
+_X__OXXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 6
+_X___XXX__
+___XO__X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 7
+_X___XXX__
+___X_O_X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 8
+_X___XXX__
+___X__OX__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 9
+_X___XXX__
+___X___X__
+XXXXX_OX__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 10
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____XOX__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 11
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X__O___
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 12
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X_O____
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 13
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_XO_____
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 14
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X_OXX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 15
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+____O_XXXX
+___X__XXXX
+___X__XXXX
+__XX______
+
+Command 16
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___XO_XXXX
+___X__XXXX
+__XX______
+
+Command 17
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___XO_XXXX
+__XX______
+
+Command 18
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XXO_____
+
+Command 19
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX_O____
+
+Command 20
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX__O___
+
+Command 21
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX___O__
+
+Command 22
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX____O_
+
+Command 23
+_X___XXX__
+___X___X__
+XXXXX__X__
+X____X_X__
+_X_X______
+__X__XX___
+______XXXX
+___X__XXXX
+___X__XXXX
+__XX_____O
+
+Simulation end
+Quit? Enter "true" to quit or hit enter to run another simulation
